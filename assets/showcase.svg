@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 824" width="1200" height="824" role="img" aria-label="showcase.svg">
+<defs>
+
+<linearGradient id="s-bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#08080D"/><stop offset="0.5" stop-color="#0B0813"/><stop offset="1" stop-color="#060A12"/>
+</linearGradient>
+<radialGradient id="s-gl1" cx="0.22" cy="0.28" r="0.6">
+  <stop offset="0" stop-color="#FA2D48" stop-opacity="0.20"/><stop offset="1" stop-color="#FA2D48" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="s-gl2" cx="0.78" cy="0.28" r="0.6">
+  <stop offset="0" stop-color="#7C5CFF" stop-opacity="0.24"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="s-gl3" cx="0.5" cy="1.0" r="0.6">
+  <stop offset="0" stop-color="#22D3EE" stop-opacity="0.12"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="s-phone" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#1B1B26"/><stop offset="1" stop-color="#0B0B12"/>
+</linearGradient>
+<linearGradient id="s-dockfade" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="0.55" stop-color="#000000" stop-opacity="0.9"/><stop offset="1" stop-color="#000000" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="s-npbg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#2A0E24"/><stop offset="0.45" stop-color="#190B2E"/><stop offset="1" stop-color="#05060B"/>
+</linearGradient>
+<radialGradient id="s-npglow" cx="0.5" cy="0.22" r="0.7">
+  <stop offset="0" stop-color="#E12AA8" stop-opacity="0.55"/><stop offset="0.5" stop-color="#7C5CFF" stop-opacity="0.25"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="s-npart" cx="0.25" cy="0.15" r="0.9">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="s-play" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FF5D73"/><stop offset="1" stop-color="#FA2D48"/>
+</linearGradient>
+<clipPath id="s-clip"><rect width="1200" height="824" rx="30"/></clipPath>
+<clipPath id="s-p1scr"><rect x="10" y="10" width="292" height="536" rx="37"/></clipPath>
+<clipPath id="s-p2scr"><rect x="10" y="10" width="292" height="536" rx="37"/></clipPath>
+<linearGradient id="s10g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5D73"/><stop offset="1" stop-color="#5A1238"/></linearGradient>
+<radialGradient id="s10h" cx="0.25" cy="0.15" r="0.85"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<clipPath id="s10c"><rect x="30" y="150" width="82" height="110" rx="14"/></clipPath><linearGradient id="s11g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#0E2A4A"/></linearGradient>
+<radialGradient id="s11h" cx="0.25" cy="0.15" r="0.85"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<clipPath id="s11c"><rect x="118" y="150" width="82" height="110" rx="14"/></clipPath><linearGradient id="s12g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#22124A"/></linearGradient>
+<radialGradient id="s12h" cx="0.25" cy="0.15" r="0.85"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<clipPath id="s12c"><rect x="206" y="150" width="82" height="110" rx="14"/></clipPath><linearGradient id="s20g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#4A1A0E"/></linearGradient>
+<radialGradient id="s20h" cx="0.25" cy="0.15" r="0.85"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<clipPath id="s20c"><rect x="30" y="336" width="82" height="110" rx="14"/></clipPath><linearGradient id="s21g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FA2D48"/><stop offset="1" stop-color="#3A0B1E"/></linearGradient>
+<radialGradient id="s21h" cx="0.25" cy="0.15" r="0.85"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<clipPath id="s21c"><rect x="118" y="336" width="82" height="110" rx="14"/></clipPath><linearGradient id="smpg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5D73"/><stop offset="1" stop-color="#5A1238"/></linearGradient>
+<radialGradient id="smph" cx="0.25" cy="0.15" r="0.85"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<clipPath id="smpc"><rect x="33" y="445" width="38" height="38" rx="11"/></clipPath><linearGradient id="sbigg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF4D6D"/><stop offset="1" stop-color="#3A0F4A"/></linearGradient>
+<radialGradient id="sbigh" cx="0.25" cy="0.15" r="0.85"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<clipPath id="sbigc"><rect x="46" y="106" width="220" height="220" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#s-clip)">
+<rect x="0.00" y="0.00" width="1200.00" height="824.00" rx="0" fill="url(#s-bg)" />
+<rect x="0.00" y="0.00" width="1200.00" height="824.00" rx="0" fill="url(#s-gl1)" />
+<rect x="0.00" y="0.00" width="1200.00" height="824.00" rx="0" fill="url(#s-gl2)" />
+<rect x="0.00" y="0.00" width="1200.00" height="824.00" rx="0" fill="url(#s-gl3)" />
+<rect x="502.50" y="46.00" width="195.00" height="34.00" rx="17" fill="#FFFFFF" opacity="0.06" />
+<rect x="502.50" y="46.00" width="195.00" height="34.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.18" />
+<circle cx="522.50" cy="63.00" r="3.60" fill="#FA2D48" />
+<text x="534.50" y="68.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14" font-weight="700" fill="#EDEDF4" text-anchor="start" letter-spacing="3.0" >A CLOSER LOOK</text>
+<text x="600.00" y="138.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="46" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.8" >Dark, smooth, and made for your thumb</text>
+<text x="600.00" y="178.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="21" font-weight="400" fill="#A2A2B0" text-anchor="middle" letter-spacing="0.0" >One-tap tabs, a mini player that follows you, and a full-screen player that glows.</text>
+<circle cx="424.00" cy="492.00" r="300.00" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.05" />
+<circle cx="424.00" cy="492.00" r="340.00" fill="none" stroke="#FFFFFF" stroke-width="1.0" opacity="0.035" />
+<circle cx="776.00" cy="492.00" r="300.00" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.05" />
+<circle cx="776.00" cy="492.00" r="340.00" fill="none" stroke="#FFFFFF" stroke-width="1.0" opacity="0.035" />
+<rect x="268.00" y="214.00" width="312.00" height="556.00" rx="46" fill="#101018" opacity="1" />
+<rect x="271.00" y="217.00" width="306.00" height="550.00" rx="43" fill="url(#s-phone)" stroke="#3A3A4C" stroke-width="1.4" />
+<rect x="278.00" y="224.00" width="292.00" height="536.00" rx="37" fill="#000000" />
+<g clip-path="url(#s-p1scr)" transform="translate(268,214)">
+<rect x="10.00" y="10.00" width="292.00" height="536.00" rx="37" fill="#000000" />
+<rect x="122.00" y="22.00" width="68.00" height="17.00" rx="8.5" fill="#111118" />
+<text x="32.00" y="98.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.4" >Home</text>
+<circle cx="262.00" cy="88.00" r="14.00" fill="#3F3470" />
+<circle cx="262.00" cy="88.00" r="14.00" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.18" />
+<text x="262.00" y="92.50" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0" >A</text>
+<text x="32.00" y="138.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.1" >Recommended for you</text>
+<g clip-path="url(#s10c)">
+<rect x="30.00" y="150.00" width="82.00" height="110.00" rx="0" fill="url(#s10g)" />
+<circle cx="52.96" cy="176.40" r="24.60" fill="#FFD166" opacity="0.85" />
+<circle cx="93.96" cy="229.20" r="29.52" fill="#FFD166" opacity="0.35" />
+<circle cx="75.10" cy="199.50" r="16.40" fill="#FFFFFF" opacity="0.16" />
+<rect x="30.00" y="150.00" width="82.00" height="110.00" rx="0" fill="url(#s10h)" />
+<rect x="30.50" y="150.50" width="81.00" height="109.00" rx="14" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.14" />
+</g>
+<text x="32.00" y="276.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10.8" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0" >Neon Skyline</text>
+<text x="32.00" y="289.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.2" font-weight="400" fill="#9A9AA8" text-anchor="start" letter-spacing="0.0" >Kavi</text>
+<g clip-path="url(#s11c)">
+<rect x="118.00" y="150.00" width="82.00" height="110.00" rx="0" fill="url(#s11g)" />
+<circle cx="160.64" cy="200.60" r="9.02" fill="none" stroke="#FFFFFF" stroke-width="1.8039999999999998" opacity="0.4600000000000001" />
+<circle cx="160.64" cy="200.60" r="18.04" fill="none" stroke="#FFFFFF" stroke-width="1.8039999999999998" opacity="0.37000000000000005" />
+<circle cx="160.64" cy="200.60" r="27.06" fill="none" stroke="#FFFFFF" stroke-width="1.8039999999999998" opacity="0.28" />
+<circle cx="160.64" cy="200.60" r="36.08" fill="none" stroke="#FFFFFF" stroke-width="1.8039999999999998" opacity="0.19000000000000006" />
+<circle cx="134.40" cy="238.00" r="27.88" fill="#F472B6" opacity="0.45" />
+<circle cx="187.70" cy="169.80" r="18.04" fill="#F472B6" opacity="0.55" />
+<rect x="118.00" y="150.00" width="82.00" height="110.00" rx="0" fill="url(#s11h)" />
+<rect x="118.50" y="150.50" width="81.00" height="109.00" rx="14" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.14" />
+</g>
+<text x="120.00" y="276.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10.8" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0" >Glass Waves</text>
+<text x="120.00" y="289.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.2" font-weight="400" fill="#9A9AA8" text-anchor="start" letter-spacing="0.0" >Lo-Fi Lab</text>
+<g clip-path="url(#s12c)">
+<rect x="206.00" y="150.00" width="82.00" height="110.00" rx="0" fill="url(#s12g)" />
+<circle cx="228.96" cy="176.40" r="24.60" fill="#33E1A0" opacity="0.85" />
+<circle cx="269.96" cy="229.20" r="29.52" fill="#33E1A0" opacity="0.35" />
+<circle cx="251.10" cy="199.50" r="16.40" fill="#FFFFFF" opacity="0.16" />
+<rect x="206.00" y="150.00" width="82.00" height="110.00" rx="0" fill="url(#s12h)" />
+<rect x="206.50" y="150.50" width="81.00" height="109.00" rx="14" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.14" />
+</g>
+<text x="208.00" y="276.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10.8" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0" >Midnight Drive</text>
+<text x="208.00" y="289.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.2" font-weight="400" fill="#9A9AA8" text-anchor="start" letter-spacing="0.0" >Nova</text>
+<text x="32.00" y="324.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.1" >Top Hits</text>
+<g clip-path="url(#s20c)">
+<rect x="30.00" y="336.00" width="82.00" height="110.00" rx="0" fill="url(#s20g)" />
+<circle cx="72.64" cy="386.60" r="9.02" fill="none" stroke="#FFFFFF" stroke-width="1.8039999999999998" opacity="0.4600000000000001" />
+<circle cx="72.64" cy="386.60" r="18.04" fill="none" stroke="#FFFFFF" stroke-width="1.8039999999999998" opacity="0.37000000000000005" />
+<circle cx="72.64" cy="386.60" r="27.06" fill="none" stroke="#FFFFFF" stroke-width="1.8039999999999998" opacity="0.28" />
+<circle cx="72.64" cy="386.60" r="36.08" fill="none" stroke="#FFFFFF" stroke-width="1.8039999999999998" opacity="0.19000000000000006" />
+<circle cx="46.40" cy="424.00" r="27.88" fill="#FFD166" opacity="0.45" />
+<circle cx="99.70" cy="355.80" r="18.04" fill="#FFD166" opacity="0.55" />
+<rect x="30.00" y="336.00" width="82.00" height="110.00" rx="0" fill="url(#s20h)" />
+<rect x="30.50" y="336.50" width="81.00" height="109.00" rx="14" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.14" />
+</g>
+<g clip-path="url(#s21c)">
+<rect x="118.00" y="336.00" width="82.00" height="110.00" rx="0" fill="url(#s21g)" />
+<circle cx="140.96" cy="362.40" r="24.60" fill="#FF9AB0" opacity="0.85" />
+<circle cx="181.96" cy="415.20" r="29.52" fill="#FF9AB0" opacity="0.35" />
+<circle cx="163.10" cy="385.50" r="16.40" fill="#FFFFFF" opacity="0.16" />
+<rect x="118.00" y="336.00" width="82.00" height="110.00" rx="0" fill="url(#s21h)" />
+<rect x="118.50" y="336.50" width="81.00" height="109.00" rx="14" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.14" />
+</g>
+<rect x="10.00" y="398.00" width="292.00" height="158.00" rx="0" fill="url(#s-dockfade)" />
+<rect x="24.00" y="436.00" width="264.00" height="56.00" rx="18" fill="#17171F" stroke="#2E2E3A" stroke-width="1" />
+<g clip-path="url(#smpc)">
+<rect x="33.00" y="445.00" width="38.00" height="38.00" rx="0" fill="url(#smpg)" />
+<circle cx="43.64" cy="454.12" r="11.40" fill="#FFD166" opacity="0.85" />
+<circle cx="62.64" cy="472.36" r="13.68" fill="#FFD166" opacity="0.35" />
+<circle cx="53.90" cy="462.10" r="7.60" fill="#FFFFFF" opacity="0.16" />
+<rect x="33.00" y="445.00" width="38.00" height="38.00" rx="0" fill="url(#smph)" />
+<rect x="33.50" y="445.50" width="37.00" height="37.00" rx="11" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.14" />
+</g>
+<text x="80.00" y="460.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0" >Midnight Drive</text>
+<text x="80.00" y="475.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.5" font-weight="400" fill="#9A9AA8" text-anchor="start" letter-spacing="0.0" >Nova</text>
+<circle cx="256.00" cy="464.00" r="17.00" fill="#FFFFFF" />
+<rect x="250.50" y="456.00" width="4.00" height="16.00" rx="1.6" fill="#000000" />
+<rect x="258.50" y="456.00" width="4.00" height="16.00" rx="1.6" fill="#000000" />
+<path d="M48 513 l8 -7 8 7 v8 h-5.5 v-5 h-5 v5 h-5.5z" fill="#FA2D48"/>
+<text x="56.00" y="538.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.5" font-weight="600" fill="#FA2D48" text-anchor="middle" letter-spacing="0.0" >Home</text>
+<circle cx="122.00" cy="513.00" r="2.40" fill="#7C7C8C" />
+<path d="M117 508 a6.5 6.5 0 0 0 0 10 M127 508 a6.5 6.5 0 0 1 0 10" fill="none" stroke="#7C7C8C" stroke-width="2" stroke-linecap="round"/>
+<text x="122.00" y="538.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.5" font-weight="400" fill="#7C7C8C" text-anchor="middle" letter-spacing="0.0" >Radio</text>
+<rect x="182.50" y="508.00" width="15.00" height="11.00" rx="2.5" fill="none" stroke="#7C7C8C" stroke-width="1.8" />
+<path d="M185.5 505 h9" stroke="#7C7C8C" stroke-width="1.8" stroke-linecap="round"/>
+<text x="190.00" y="538.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.5" font-weight="400" fill="#7C7C8C" text-anchor="middle" letter-spacing="0.0" >Library</text>
+<circle cx="254.50" cy="512.00" r="5.00" fill="none" stroke="#7C7C8C" stroke-width="2" />
+<path d="m258.5 516 5 5" stroke="#7C7C8C" stroke-width="2.4" stroke-linecap="round"/>
+<text x="256.00" y="538.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.5" font-weight="400" fill="#7C7C8C" text-anchor="middle" letter-spacing="0.0" >Search</text>
+</g>
+<rect x="620.00" y="214.00" width="312.00" height="556.00" rx="46" fill="#101018" opacity="1" />
+<rect x="623.00" y="217.00" width="306.00" height="550.00" rx="43" fill="url(#s-phone)" stroke="#3A3A4C" stroke-width="1.4" />
+<rect x="630.00" y="224.00" width="292.00" height="536.00" rx="37" fill="#000000" />
+<g clip-path="url(#s-p2scr)" transform="translate(620,214)">
+<rect x="10.00" y="10.00" width="292.00" height="536.00" rx="37" fill="url(#s-npbg)" />
+<rect x="10.00" y="10.00" width="292.00" height="536.00" rx="37" fill="url(#s-npglow)" />
+<rect x="122.00" y="22.00" width="68.00" height="17.00" rx="8.5" fill="#0C0C14" opacity="0.85" />
+<path d="m44 78 7 7 -7 7" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(180 44 85)" opacity="0.75"/>
+<g clip-path="url(#sbigc)">
+<rect x="46.00" y="106.00" width="220.00" height="220.00" rx="0" fill="url(#sbigg)" />
+<circle cx="160.40" cy="207.20" r="24.20" fill="none" stroke="#FFFFFF" stroke-width="4.84" opacity="0.4600000000000001" />
+<circle cx="160.40" cy="207.20" r="48.40" fill="none" stroke="#FFFFFF" stroke-width="4.84" opacity="0.37000000000000005" />
+<circle cx="160.40" cy="207.20" r="72.60" fill="none" stroke="#FFFFFF" stroke-width="4.84" opacity="0.28" />
+<circle cx="160.40" cy="207.20" r="96.80" fill="none" stroke="#FFFFFF" stroke-width="4.84" opacity="0.19000000000000006" />
+<circle cx="90.00" cy="282.00" r="74.80" fill="#FFD166" opacity="0.45" />
+<circle cx="233.00" cy="145.60" r="48.40" fill="#FFD166" opacity="0.55" />
+<rect x="46.00" y="106.00" width="220.00" height="220.00" rx="0" fill="url(#sbigh)" />
+<rect x="46.50" y="106.50" width="219.00" height="219.00" rx="26" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.14" />
+</g>
+<rect x="46.00" y="106.00" width="220.00" height="220.00" rx="26" fill="url(#s-npart)" opacity="1" />
+<text x="156.00" y="360.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.2" >Midnight Drive</text>
+<text x="156.00" y="382.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="11.5" font-weight="400" fill="#B4B4C4" text-anchor="middle" letter-spacing="0.0" >Nova · After Hours</text>
+<line x1="48" y1="404" x2="264" y2="404" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="48" y1="404" x2="138.72" y2="404" stroke="#FA2D48" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="138.72" cy="404.00" r="5.50" fill="#FFFFFF" />
+<text x="48.00" y="422.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.5" font-weight="400" fill="#9A9AA8" text-anchor="start" letter-spacing="0.0" >1:24</text>
+<text x="264.00" y="422.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.5" font-weight="400" fill="#9A9AA8" text-anchor="end" letter-spacing="0.0" >-1:56</text>
+<text x="48.00" y="466.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="12" font-weight="600" fill="#C9C9D6" text-anchor="middle" letter-spacing="0.0" >1×</text>
+<path d="M90 454 v16 l12 -8z M104 454 v16 l12 -8z" fill="#FFFFFF" opacity="0.9"/>
+<circle cx="156.00" cy="462.00" r="24.00" fill="url(#s-play)" />
+<rect x="149.00" y="453.00" width="5.00" height="18.00" rx="1.6" fill="#FFFFFF" />
+<rect x="158.00" y="453.00" width="5.00" height="18.00" rx="1.6" fill="#FFFFFF" />
+<path d="M214 454 v16 l-12 -8z M200 454 v16 l-12 -8z" fill="#FFFFFF" opacity="0.9"/>
+<g transform="translate(256,453)" fill="none" stroke="#C9C9D6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M8 7l4-4 4 4"/><path d="M5 12v6a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 18v-6"/></g>
+<path d="M44 506 h4 l5 -4 v16 l-5 -4 h-4z" fill="#C9C9D6"/>
+<line x1="64" y1="510" x2="260" y2="510" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="64" y1="510" x2="201.2" y2="510" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="201.20" cy="510.00" r="5.00" fill="#FFFFFF" />
+</g>
+<text x="424.00" y="804.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18" font-weight="500" fill="#B0B0BE" text-anchor="middle" letter-spacing="0.0" >Home — fresh picks, every visit</text>
+<text x="776.00" y="804.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18" font-weight="500" fill="#B0B0BE" text-anchor="middle" letter-spacing="0.0" >Now Playing — everything within reach</text>
+<rect x="71.00" y="372.00" width="173.00" height="40.00" rx="20" fill="#0F0F17" stroke="#25252F" stroke-width="1.1" />
+<circle cx="93.00" cy="392.00" r="12.00" fill="#FA2D48" opacity="0.18" />
+<g transform="translate(87.00,386.00) scale(0.5)" fill="none" stroke="#FA2D48" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" fill="#fff" stroke="none"/></g>
+<text x="113.00" y="397.50" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.5" font-weight="600" fill="#D4D4E0" text-anchor="start" letter-spacing="0.1" >Repeat &amp; queue</text>
+<rect x="34.00" y="424.00" width="210.00" height="40.00" rx="20" fill="#0F0F17" stroke="#25252F" stroke-width="1.1" />
+<circle cx="56.00" cy="444.00" r="12.00" fill="#FF8A3D" opacity="0.18" />
+<g transform="translate(50.00,438.00) scale(0.5)" fill="none" stroke="#FF8A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 5 13h6l-1 9 8-11h-6z"/></g>
+<text x="76.00" y="449.50" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.5" font-weight="600" fill="#D4D4E0" text-anchor="start" letter-spacing="0.1" >Lock-screen controls</text>
+<rect x="73.00" y="476.00" width="171.00" height="40.00" rx="20" fill="#0F0F17" stroke="#25252F" stroke-width="1.1" />
+<circle cx="95.00" cy="496.00" r="12.00" fill="#33E1A0" opacity="0.18" />
+<g transform="translate(89.00,490.00) scale(0.5)" fill="none" stroke="#33E1A0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M4 11h10M4 16h6"/><path d="M17 3v10M14 10l3 3 3-3M14 19.5h6"/></g>
+<text x="115.00" y="501.50" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.5" font-weight="600" fill="#D4D4E0" text-anchor="start" letter-spacing="0.1" >Offline playlists</text>
+<rect x="956.00" y="372.00" width="163.00" height="40.00" rx="20" fill="#0F0F17" stroke="#25252F" stroke-width="1.1" />
+<circle cx="978.00" cy="392.00" r="12.00" fill="#22D3EE" opacity="0.18" />
+<g transform="translate(972.00,386.00) scale(0.5)" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2" fill="#fff" stroke="none"/><path d="M8.6 8.6a5 5 0 0 0 0 6.8M15.4 8.6a5 5 0 0 1 0 6.8M5.7 5.7a9 9 0 0 0 0 12.6M18.3 5.7a9 9 0 0 1 0 12.6"/></g>
+<text x="998.00" y="397.50" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.5" font-weight="600" fill="#D4D4E0" text-anchor="start" letter-spacing="0.1" >Live radio 24/7</text>
+<rect x="956.00" y="424.00" width="155.00" height="40.00" rx="20" fill="#0F0F17" stroke="#25252F" stroke-width="1.1" />
+<circle cx="978.00" cy="444.00" r="12.00" fill="#7C5CFF" opacity="0.18" />
+<g transform="translate(972.00,438.00) scale(0.5)" fill="none" stroke="#7C5CFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.3"/><path d="m15.4 15.4 5 5"/></g>
+<text x="998.00" y="449.50" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.5" font-weight="600" fill="#D4D4E0" text-anchor="start" letter-spacing="0.1" >55 genre tiles</text>
+<rect x="956.00" y="476.00" width="166.00" height="40.00" rx="20" fill="#0F0F17" stroke="#25252F" stroke-width="1.1" />
+<circle cx="978.00" cy="496.00" r="12.00" fill="#E12AA8" opacity="0.18" />
+<g transform="translate(972.00,490.00) scale(0.5)" fill="none" stroke="#E12AA8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z" fill="#fff" stroke="none"/></g>
+<text x="998.00" y="501.50" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.5" font-weight="600" fill="#D4D4E0" text-anchor="start" letter-spacing="0.1" >Soft UI sounds</text>
+<path d="M150 244 Q151.08 248.92 156 250 Q151.08 251.08 150 256 Q148.92 251.08 144 250 Q148.92 248.92 150 244Z" fill="#FFFFFF" opacity="0.5"/>
+<path d="M1040 245 Q1040.9 249.1 1045 250 Q1040.9 250.9 1040 255 Q1039.1 250.9 1035 250 Q1039.1 249.1 1040 245Z" fill="#FFFFFF" opacity="0.45"/>
+<path d="M60 635 Q60.9 639.1 65 640 Q60.9 640.9 60 645 Q59.1 640.9 55 640 Q59.1 639.1 60 635Z" fill="#FFFFFF" opacity="0.4"/>
+<path d="M1140 634 Q1141.08 638.92 1146 640 Q1141.08 641.08 1140 646 Q1138.92 641.08 1134 640 Q1138.92 638.92 1140 634Z" fill="#FFFFFF" opacity="0.5"/>
+</g>
+</svg>

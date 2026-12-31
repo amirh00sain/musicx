@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 168" width="1200" height="168" role="img" aria-label="footer.svg">
+<defs>
+
+<linearGradient id="ft-bg" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#0B0910"/><stop offset="0.5" stop-color="#0E0A18"/><stop offset="1" stop-color="#080C14"/>
+</linearGradient>
+<radialGradient id="ft-gl1" cx="0.08" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#FA2D48" stop-opacity="0.26"/><stop offset="1" stop-color="#FA2D48" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="ft-gl2" cx="0.92" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#22D3EE" stop-opacity="0.20"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="ft-brand" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FF7285"/><stop offset="0.5" stop-color="#FA2D48"/><stop offset="1" stop-color="#C21B50"/>
+</linearGradient>
+<linearGradient id="ft-wave" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#FA2D48" stop-opacity="0"/><stop offset="0.25" stop-color="#FA2D48" stop-opacity="0.7"/>
+  <stop offset="0.5" stop-color="#E12AA8" stop-opacity="0.8"/><stop offset="0.75" stop-color="#7C5CFF" stop-opacity="0.7"/>
+  <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="ft-clip"><rect width="1200" height="168" rx="30"/></clipPath>
+
+</defs>
+<g clip-path="url(#ft-clip)">
+<rect x="0.00" y="0.00" width="1200.00" height="168.00" rx="0" fill="url(#ft-bg)" />
+<rect x="0.00" y="0.00" width="1200.00" height="168.00" rx="0" fill="url(#ft-gl1)" />
+<rect x="0.00" y="0.00" width="1200.00" height="168.00" rx="0" fill="url(#ft-gl2)" />
+<rect x="64.00" y="56.00" width="56.00" height="56.00" rx="17" fill="url(#ft-brand)" />
+<rect x="64.00" y="56.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(73.5,63.5) scale(1.55)" fill="#FFFFFF"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></g>
+<text x="138.00" y="84.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.5" >MusicX</text>
+<text x="138.00" y="112.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="17" font-weight="400" fill="#9C9CAC" text-anchor="start" letter-spacing="0.0" >Press play. Stay a while.</text>
+<rect x="818.00" y="62.00" width="318.00" height="44.00" rx="22" fill="#FFFFFF" opacity="0.06" />
+<rect x="818.00" y="62.00" width="318.00" height="44.00" rx="22" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.18" />
+<text x="840.00" y="89.50" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18" font-weight="600" fill="#DADAE6" text-anchor="start" letter-spacing="0.2" >github.com/amirh00sain/musicx</text>
+<polyline points="0,142.0 10,142.3 20,142.8 30,142.9 40,141.9 50,140.2 60,139.0 70,139.8 80,142.5 90,145.5 100,146.6 110,144.8 120,141.1 130,138.3 140,138.0 150,140.1 160,142.7 170,144.2 180,144.0 190,142.8 200,141.7 210,141.3 220,141.5 230,141.9 240,142.0 250,142.0 260,142.0 270,142.0 280,141.9 290,141.5 300,141.2 310,141.6 320,142.8 330,144.1 340,144.4 350,142.9 360,140.1 370,137.9 380,138.1 390,140.9 400,145.0 410,147.6 420,146.8 430,142.9 440,138.4 450,136.1 460,137.5 470,141.4 480,145.4 490,146.9 500,145.4 510,142.2 520,139.6 530,139.0 540,140.2 550,142.0 560,143.1 570,143.1 580,142.5 590,142.0 600,141.8 610,141.9 620,142.0 630,142.0 640,142.1 650,142.3 660,142.3 670,141.8 680,140.9 690,140.3 700,140.8 710,142.7 720,144.8 730,145.6 740,144.0 750,140.6 760,137.5 770,136.9 780,139.6 790,144.1 800,147.5 810,147.5 820,144.2 830,139.6 840,136.8 850,137.3 860,140.5 870,144.1 880,145.9 890,145.1 900,142.8 910,140.7 920,140.0 930,140.7 940,141.8 950,142.4 960,142.4 970,142.2 980,142.0 990,142.0 1000,142.0 1010,141.9 1020,142.0 1030,142.4 1040,142.9 1050,143.0 1060,142.0 1070,140.4 1080,139.3 1090,139.9 1100,142.1 1110,144.3 1120,145.1 1130,143.9 1140,141.7 1150,140.2 1160,140.1 1170,141.1 1180,142.2 1190,142.4 1200,142.0" fill="none" stroke="url(#ft-wave)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

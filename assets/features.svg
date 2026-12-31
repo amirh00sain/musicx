@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 772" width="1200" height="772" role="img" aria-label="features.svg">
+<defs>
+
+<linearGradient id="f-bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#09090E"/><stop offset="0.55" stop-color="#0B0812"/><stop offset="1" stop-color="#070B12"/>
+</linearGradient>
+<radialGradient id="f-gl1" cx="0.12" cy="0.05" r="0.55">
+  <stop offset="0" stop-color="#FA2D48" stop-opacity="0.20"/><stop offset="1" stop-color="#FA2D48" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="f-gl2" cx="0.9" cy="0.1" r="0.55">
+  <stop offset="0" stop-color="#7C5CFF" stop-opacity="0.22"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="f-gl3" cx="0.78" cy="1.0" r="0.55">
+  <stop offset="0" stop-color="#22D3EE" stop-opacity="0.14"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="f-card" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#13131C"/><stop offset="1" stop-color="#0B0B11"/>
+</linearGradient>
+<clipPath id="f-clip"><rect width="1200" height="772" rx="30"/></clipPath>
+
+<linearGradient id="f-t0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FA2D48"/><stop offset="1" stop-color="#FF8A3D"/></linearGradient>
+<linearGradient id="f-t0-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FA2D48" stop-opacity="0.14"/><stop offset="1" stop-color="#FA2D48" stop-opacity="0"/></linearGradient>
+
+<linearGradient id="f-t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E12AA8"/><stop offset="1" stop-color="#7C5CFF"/></linearGradient>
+<linearGradient id="f-t1-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E12AA8" stop-opacity="0.14"/><stop offset="1" stop-color="#E12AA8" stop-opacity="0"/></linearGradient>
+
+<linearGradient id="f-t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+<linearGradient id="f-t2-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.14"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+
+<linearGradient id="f-t3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#33E1A0"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<linearGradient id="f-t3-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33E1A0" stop-opacity="0.14"/><stop offset="1" stop-color="#33E1A0" stop-opacity="0"/></linearGradient>
+
+<linearGradient id="f-t4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#FFC24B"/></linearGradient>
+<linearGradient id="f-t4-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8A3D" stop-opacity="0.14"/><stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/></linearGradient>
+
+<linearGradient id="f-t5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#FF4D8D"/></linearGradient>
+<linearGradient id="f-t5-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7C5CFF" stop-opacity="0.14"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></linearGradient>
+
+</defs>
+<g clip-path="url(#f-clip)">
+<rect x="0.00" y="0.00" width="1200.00" height="772.00" rx="0" fill="url(#f-bg)" />
+<rect x="0.00" y="0.00" width="1200.00" height="772.00" rx="0" fill="url(#f-gl1)" />
+<rect x="0.00" y="0.00" width="1200.00" height="772.00" rx="0" fill="url(#f-gl2)" />
+<rect x="0.00" y="0.00" width="1200.00" height="772.00" rx="0" fill="url(#f-gl3)" />
+<rect x="64.00" y="50.00" width="137.98" height="34.00" rx="17" fill="#FFFFFF" opacity="0.06" />
+<rect x="64.00" y="50.00" width="137.98" height="34.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.18" />
+<circle cx="84.00" cy="67.00" r="3.60" fill="#FA2D48" />
+<text x="96.00" y="72.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14" font-weight="700" fill="#EDEDF4" text-anchor="start" letter-spacing="3.0" >FEATURES</text>
+<text x="64.00" y="140.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="46" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.8" >Everything you need to press play</text>
+<text x="64.00" y="180.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="22" font-weight="400" fill="#A2A2B0" text-anchor="start" letter-spacing="0.0" >A whole music world, kept effortlessly simple.</text>
+<rect x="64.00" y="214.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#23232E" stroke-width="1.2" />
+<rect x="65.0" y="215.0" width="339.3" height="150" rx="23" fill="url(#f-t0-t)"/>
+<rect x="90.00" y="240.00" width="56.00" height="56.00" rx="17" fill="url(#f-t0)" />
+<rect x="90.00" y="240.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(105.50,255.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 20v-4h-4"/></g>
+<text x="379.33" y="262.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#5F5F70" text-anchor="end" letter-spacing="1.5" >01</text>
+<text x="90.00" y="336.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >Fresh every few hours</text>
+<text x="90.00" y="372.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >Home rebuilds itself every 3</text>
+<text x="90.00" y="399.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >hours, with a new lineup of</text>
+<text x="90.00" y="426.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >genres chosen each day.</text>
+<rect x="429.33" y="214.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#23232E" stroke-width="1.2" />
+<rect x="430.3" y="215.0" width="339.3" height="150" rx="23" fill="url(#f-t1-t)"/>
+<rect x="455.33" y="240.00" width="56.00" height="56.00" rx="17" fill="url(#f-t1)" />
+<rect x="455.33" y="240.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(470.83,255.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.3"/><path d="m15.4 15.4 5 5"/></g>
+<text x="744.67" y="262.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#5F5F70" text-anchor="end" letter-spacing="1.5" >02</text>
+<text x="455.33" y="336.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >Search anything</text>
+<text x="455.33" y="372.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >Look up songs and artists, or</text>
+<text x="455.33" y="399.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >roam 55 genre tiles — from Lo-Fi</text>
+<text x="455.33" y="426.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >to Persian Pop.</text>
+<rect x="794.67" y="214.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#23232E" stroke-width="1.2" />
+<rect x="795.7" y="215.0" width="339.3" height="150" rx="23" fill="url(#f-t2-t)"/>
+<rect x="820.67" y="240.00" width="56.00" height="56.00" rx="17" fill="url(#f-t2)" />
+<rect x="820.67" y="240.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(836.17,255.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2" fill="#fff" stroke="none"/><path d="M8.6 8.6a5 5 0 0 0 0 6.8M15.4 8.6a5 5 0 0 1 0 6.8M5.7 5.7a9 9 0 0 0 0 12.6M18.3 5.7a9 9 0 0 1 0 12.6"/></g>
+<text x="1110.00" y="262.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#5F5F70" text-anchor="end" letter-spacing="1.5" >03</text>
+<text x="820.67" y="336.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >Live radio, always on</text>
+<text x="820.67" y="372.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >Free 24/7 stations from SomaFM,</text>
+<text x="820.67" y="399.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >Radio Paradise and NTS, just</text>
+<text x="820.67" y="426.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >one tap away.</text>
+<rect x="64.00" y="486.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#23232E" stroke-width="1.2" />
+<rect x="65.0" y="487.0" width="339.3" height="150" rx="23" fill="url(#f-t3-t)"/>
+<rect x="90.00" y="512.00" width="56.00" height="56.00" rx="17" fill="url(#f-t3)" />
+<rect x="90.00" y="512.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(105.50,527.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M4 11h10M4 16h6"/><path d="M17 3v10M14 10l3 3 3-3M14 19.5h6"/></g>
+<text x="379.33" y="534.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#5F5F70" text-anchor="end" letter-spacing="1.5" >04</text>
+<text x="90.00" y="608.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >Playlists that go offline</text>
+<text x="90.00" y="644.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >Save songs to playlists and</text>
+<text x="90.00" y="671.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >MusicX keeps their audio in your</text>
+<text x="90.00" y="698.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >browser for offline listening.</text>
+<rect x="429.33" y="486.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#23232E" stroke-width="1.2" />
+<rect x="430.3" y="487.0" width="339.3" height="150" rx="23" fill="url(#f-t4-t)"/>
+<rect x="455.33" y="512.00" width="56.00" height="56.00" rx="17" fill="url(#f-t4)" />
+<rect x="455.33" y="512.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(470.83,527.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" fill="#fff" stroke="none"/></g>
+<text x="744.67" y="534.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#5F5F70" text-anchor="end" letter-spacing="1.5" >05</text>
+<text x="455.33" y="608.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >A player that feels native</text>
+<text x="455.33" y="644.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >Queue, repeat, 0.5×–2× speed,</text>
+<text x="455.33" y="671.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >lock-screen controls and</text>
+<text x="455.33" y="698.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >downloads — all a swipe away.</text>
+<rect x="794.67" y="486.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#23232E" stroke-width="1.2" />
+<rect x="795.7" y="487.0" width="339.3" height="150" rx="23" fill="url(#f-t5-t)"/>
+<rect x="820.67" y="512.00" width="56.00" height="56.00" rx="17" fill="url(#f-t5)" />
+<rect x="820.67" y="512.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(836.17,527.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z" fill="#fff" stroke="none"/></g>
+<text x="1110.00" y="534.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#5F5F70" text-anchor="end" letter-spacing="1.5" >06</text>
+<text x="820.67" y="608.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >Alive in every detail</text>
+<text x="820.67" y="644.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >OLED-black design, vibrant cover</text>
+<text x="820.67" y="671.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >art and soft glassy UI sounds you</text>
+<text x="820.67" y="698.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A6A6B4" text-anchor="start" letter-spacing="0.05" >can switch off.</text>
+</g>
+</svg>
